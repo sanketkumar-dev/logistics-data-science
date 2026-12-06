@@ -36,3 +36,17 @@ Virtual internship project (YuvaIntern, Nov-Dec 2026) using the public DataCo Sm
 
 ## Tools
 Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, Jupyter Notebook
+
+## Task 4: Supply Chain Network Optimization
+
+**Goal:** Formulate and solve a Multi-Echelon Mixed-Integer Linear Programming (MILP) distribution model in Python (`scipy.optimize.milp`) to minimize end-to-end logistics costs.
+
+**What I did**
+- Extracted empirical monthly regional demand (`order_item_quantity`) and shipping lead times (`days_for_shipping_real`) from `dataco_cleaned.csv`.
+- Built a constrained MILP model optimizing binary warehouse activation (`WH_NorthAmerica`, `WH_Europe`, `WH_AsiaPacific`), market routing, and shipping tier selection across 4 operational scenarios.
+- Generated scenario comparison tables, cost breakdown plots, and a self-contained technical report (`reports/Task4_Network_Optimization_Report.docx`).
+
+**Result:** Achieved global optimality across all scenarios—Baseline cost of **$161,788.10** ($15.17/unit at 3.6d SLA), Strict 2.7d SLA at **$174,870.68**, +20% Peak Surge at **$202,261.29**, and Europe Hub Disruption at **$163,870.10**.
+
+## Tools
+Python, pandas, NumPy, SciPy, Matplotlib, Seaborn, scikit-learn, Jupyter Notebook

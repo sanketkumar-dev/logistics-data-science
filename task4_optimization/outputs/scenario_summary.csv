@@ -1,0 +1,5 @@
+Scenario,Status,Total Cost ($),Fixed Cost ($),Transport Cost ($),Unit Cost ($),Avg Lead Time
+1. Baseline (SLA <= 3.6d),Optimal,"$161,788.10","$94,000.00","$67,788.10",$15.17,3.60d
+2. Strict SLA (SLA <= 2.7d),Optimal,"$174,870.68","$94,000.00","$80,870.68",$16.39,2.70d
+3. Peak Surge (+20% Demand),Optimal,"$202,261.29","$152,000.00","$50,261.29",$15.80,3.60d
+4. Hub Disruption (Europe Offline),Optimal,"$163,870.10","$102,000.00","$61,870.10",$15.36,3.60d

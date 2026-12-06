@@ -1,0 +1,8 @@
+Warehouse,Market,Shipping_Mode,Allocated_Units,Transport_Cost_USD
+WH_Europe,Africa,First Class,711.0,4302.97
+WH_Europe,Europe,Standard Class,2923.0,9938.2
+WH_Europe,LATAM,Standard Class,1167.0,10386.3
+WH_AsiaPacific,LATAM,Standard Class,1970.0,17533.0
+WH_AsiaPacific,Pacific Asia,First Class,1405.1,8503.66
+WH_AsiaPacific,Pacific Asia,Standard Class,918.9,3124.26
+WH_AsiaPacific,USCA,Standard Class,1573.0,13999.7

@@ -50,3 +50,15 @@ Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, Jupyter Notebook
 
 ## Tools
 Python, pandas, NumPy, SciPy, Matplotlib, Seaborn, scikit-learn, Jupyter Notebook
+
+## Task 5: Simulation and Scenario Analysis for Logistics Operations
+
+**Goal:** Build an empirical Monte Carlo continuous-review `(s, Q)` inventory and fulfillment simulation in Python (`task5_simulation/logistics_simulation.py`) to evaluate cost, fill rate, and lead-time SLA resilience.
+
+**What I did**
+
+- Calibrated daily demand (`order_item_quantity`), weekday seasonality, and lognormal replenishment lead times (`days_for_shipping_real`) from `data/dataco_cleaned.csv` across `WH_NorthAmerica` (`306.61/d`, `3.50d`), `WH_Europe` (`296.69/d`, `3.49d`), and `WH_AsiaPacific` (`214.01/d`, `3.50d`).
+- Simulated 5 operational scenarios over a 90-day horizon with 1,000 replications each (`5,000` total runs, `RNG_SEED = 42`).
+- Generated replication and summary CSVs, 4 diagnostic charts, and `reports/Task5_Simulation_Report.docx`.
+
+**Result:** Baseline mean 90-day cost of **$1,319,222.87** (`98.49%` fill rate, `70.29%` OTD `<= 4.0d`), Dynamic Safety Stock at **$1,356,435.11** (`99.58%` fill rate), +20% Peak Surge at **$1,656,359.36** (`62.16%` OTD), Europe Hub Disruption at **$1,446,980.28** (`60.88%` OTD), and Hybrid Safety + Express Routing at **$1,557,707.83** (`99.85%` fill rate, `84.16%` OTD).

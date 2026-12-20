@@ -1,0 +1,6 @@
+scenario_key,scenario_label,mean_total_cost,ci95_low,ci95_high,p95_total_cost,mean_holding_cost,mean_stockout_cost,mean_transport_cost,mean_ordering_cost,mean_fill_rate_pct,mean_lead_days,mean_on_time_pct
+S1_Baseline_sQ,"S1: Baseline Static (s, Q)",1319222.87,1317265.97,1321179.76,1369891.32,146398.63,16573.67,1105467.53,50783.03,98.49,3.49,70.29
+S2_Dynamic_SafetyStock,S2: Dynamic Safety Stock (97.5% CSL),1356435.11,1354577.03,1358293.19,1404776.04,183061.94,4655.31,1117380.88,51336.98,99.58,3.51,69.72
+S3_Peak_Demand_Surge,S3: +20% Peak Demand Surge,1656359.36,1654062.3,1658656.42,1721182.2,202316.88,17048.7,1386031.7,50962.08,98.71,3.89,62.16
+S4_Europe_Hub_Disruption,S4: WH_Europe Lead-Time Disruption,1446980.28,1444876.72,1449083.84,1503812.46,180762.68,19220.88,1196280.16,50716.55,98.38,4.13,60.88
+S5_Hybrid_Expedite_Resilient,S5: Hybrid Safety + Express Routing,1557707.83,1555542.35,1559873.3,1615532.07,198706.99,1826.06,1305713.41,51461.37,99.85,2.95,84.16

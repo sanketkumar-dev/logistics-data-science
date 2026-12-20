@@ -1,0 +1,4 @@
+model,mae,rmse,mape_pct,r2
+Ridge Regression,172.47,216.12,235.0,-1.2508
+Random Forest,180.08,224.84,244.6,-1.4362
+Gradient Boosting,200.42,250.95,272.87,-2.035

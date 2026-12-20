@@ -1,0 +1,5 @@
+scenario,monthly_units,sla_target_days,achieved_sla_days,total_monthly_cost_usd,cost_per_unit_usd
+Historical_Baseline_SLA_3.6d,11927.9,3.6,3.6,189794.04,15.91
+Forecast_Driven_SLA_3.2d,11927.9,3.2,3.2,202714.37,17.0
+Forecast_Surge_+15%_SLA_3.0d,13717.1,3.0,3.0,240652.19,17.54
+Forecast_Strict_SLA_2.6d,11927.9,2.6,2.6,223099.12,18.7

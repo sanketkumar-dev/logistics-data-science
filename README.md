@@ -62,3 +62,15 @@ Python, pandas, NumPy, SciPy, Matplotlib, Seaborn, scikit-learn, Jupyter Noteboo
 - Generated replication and summary CSVs, 4 diagnostic charts, and `reports/Task5_Simulation_Report.docx`.
 
 **Result:** Baseline mean 90-day cost of **$1,319,222.87** (`98.49%` fill rate, `70.29%` OTD `<= 4.0d`), Dynamic Safety Stock at **$1,356,435.11** (`99.58%` fill rate), +20% Peak Surge at **$1,656,359.36** (`62.16%` OTD), Europe Hub Disruption at **$1,446,980.28** (`60.88%` OTD), and Hybrid Safety + Express Routing at **$1,557,707.83** (`99.85%` fill rate, `84.16%` OTD).
+
+## Task 6: Integrated Data Science Project for Logistics Efficiency Improvement
+
+**Goal:** Build an end-to-end capstone pipeline (`task6_integrated/integrated_pipeline.py`) integrating data quality auditing, exploratory bottleneck analysis, chronological demand forecasting, constrained network optimization, and Task 5 Monte Carlo risk simulation.
+
+**What I did**
+
+- Audited `data/dataco_cleaned.csv` across `WH_NorthAmerica`, `WH_Europe`, and `WH_AsiaPacific` and quantified late-delivery risk across all four shipping tiers.
+- Trained `Ridge Regression`, `Random Forest`, and `Gradient Boosting` on a strict chronological 80/20 split using 14 lagged, rolling, calendar, and Fourier features on a daily zero-filled calendar grid (`asfreq("D", fill_value=0.0)`).
+- Passed the 30-day demand forecast (`11,927.9` monthly units) into a `scipy.optimize.milp` distribution model across 4 SLA scenarios and generated 4 diagnostic charts plus `reports/Task6_Integrated_Capstone_Report.docx`.
+
+**Result:** On the zero-filled daily calendar test grid, `Ridge Regression` led (`MAE = 172.47`, `RMSE = 216.12`, `MAPE = 235.00%`, `R² = -1.2508`), highlighting sparse/zero-demand tail days compared to Task 3's active-day benchmark (`~11.75%` MAPE). Forecast-driven optimization solved to optimality across all 4 scenarios: Baseline 3.6d SLA at **$189,794.04** (`$15.91/unit`), 3.2d SLA at **$202,714.37** (`$17.00/unit`), +15% Surge 3.0d SLA at **$240,652.19** (`$17.54/unit`), and Strict 2.6d SLA at **$223,099.12** (`$18.70/unit`).
